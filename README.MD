@@ -9,8 +9,8 @@
 | Nome | RM |
 |------|----|
 | GUilherme Rezende Bezerra | RM 98508 |
-| Gustavo Brisqui | RM  |
-| Matheus Brisqui | RM  |
+| Gustavo Brisqui | RM  97969|
+| Matheus Brisqui | RM  97892|
 
 ---
 
