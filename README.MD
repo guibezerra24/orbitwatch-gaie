@@ -98,6 +98,8 @@ Execute todas as células em ordem.
 A última célula do notebook sobe a interface automaticamente no navegador via `app.launch()`.
 
 ---
+### Link da aplicação no ar
+>link da aplcação: https://huggingface.co/spaces/Gui24/orbitwatch
 
 ## 📁 Estrutura do Repositório
 
